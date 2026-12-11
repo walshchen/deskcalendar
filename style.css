@@ -47,7 +47,7 @@ a { color: var(--accent); }
 table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
 th { color: var(--muted); font-weight: 600; white-space: nowrap; }
-.shot { display: block; max-width: 100%; width: 420px; margin: 14px auto 4px; border-radius: 10px; }
+.shot { display: block; max-width: 100%; width: 100%; margin: 14px auto 4px; border-radius: 10px; }
 .muted { color: var(--muted); font-size: 14px; }
 .nav { margin-top: 14px; font-size: 15px; }
 .nav a { color: #9cc4f5; margin-right: 18px; }
