@@ -59,6 +59,8 @@
       <li>上述資料會儲存在您電腦的使用者資料夾（<code>%APPDATA%\DeskCalendar</code>）中，讓程式在離線時也能顯示行程。</li>
       <li>Google 發給本程式的登入憑證（權杖）以 Windows 內建的資料保護機制（DPAPI）加密，只有同一個 Windows 使用者帳戶能解開。</li>
       <li>本程式不會把資料上傳到開發者或任何第三方的伺服器。</li>
+      <li><strong>Google 授權檔：</strong>如果您匯入了開發者提供的授權檔，它會存放在同一個資料夾。檔案內容是連接 Google 所需的用戶端設定、授權對象名稱、到期日，以及（若有綁定）由這台電腦的 Windows 識別碼換算出的本機代碼；不包含您的行事曆、工作或 Google 帳號資料。
+          授權檔的檢查完全在您的電腦上進行，程式不會為此連線到開發者或任何伺服器。本機代碼只顯示在設定畫面，只有在您自己把它告訴開發者時，開發者才會知道。</li>
     </ul>
   </section>
 
@@ -85,7 +87,7 @@
     <ul>
       <li><strong>移除單一帳號：</strong>在本程式「設定 → Google 帳號」選取帳號後按「移除帳號」。本程式會刪除這台電腦上該帳號的所有資料與登入憑證，並向 Google 撤銷授權。</li>
       <li><strong>從 Google 端撤銷：</strong>到 <a href="https://myaccount.google.com/permissions" rel="noopener">Google 帳戶的第三方存取權頁面</a>移除本程式的存取權。</li>
-      <li><strong>清除所有資料：</strong>在本程式「設定 → 一般」按「清除所有資料…」。本程式會登出所有 Google 帳號並向 Google 撤銷授權，刪除這台電腦上的行事曆、待辦事項、設定與登入憑證，然後結束。</li>
+      <li><strong>清除所有資料：</strong>在本程式「設定 → 一般」按「清除所有資料…」。本程式會登出所有 Google 帳號並向 Google 撤銷授權，刪除這台電腦上的行事曆、待辦事項、設定、登入憑證與授權檔，然後結束。</li>
       <li><strong>解除安裝時刪除：</strong>解除安裝程式會詢問是否一併刪除資料。選「是」的效果與「清除所有資料」相同；選「否」則資料會保留在 <code>%APPDATA%\DeskCalendar</code> 資料夾，您也可以之後自行刪除該資料夾。</li>
     </ul>
     <p>以上動作不會刪除您存放在 Google 上的日曆與工作。</p>
@@ -123,6 +125,8 @@
     <h3>Storage and security</h3>
     <p>Data is cached in your Windows user profile (<code>%APPDATA%\DeskCalendar</code>) so the app works offline.
        OAuth tokens are encrypted with the Windows Data Protection API (DPAPI) and can only be decrypted by the same Windows user account. Nothing is uploaded to the developer or to any third party.</p>
+    <p>If you import a license file provided by the developer, it is stored in the same folder. It contains the Google client settings needed to connect, the licensee name, the expiry date and, if the license is bound to one computer, a machine code derived from this computer’s Windows identifier. It contains none of your calendar, task or Google account data.
+       The license is checked entirely on your computer; the app does not contact the developer or any server to do so. The machine code is only shown in Settings, and the developer learns it only if you choose to send it.</p>
 
     <h3>Sharing</h3>
     <p>The app connects only to Google’s servers (and to any calendar URL you explicitly subscribe to; your Google data is never sent there).
@@ -135,7 +139,7 @@
     <h3>Retention and deletion</h3>
     <p>Data stays on your computer until you remove it. You can remove an account in the app (Settings → Google accounts → Remove account), which deletes that account’s local data and tokens and revokes access;
        revoke access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>;
-       use “Clear all data…” (Settings → General), which signs out and revokes every Google account and deletes all local calendars, tasks, settings and tokens;
+       use “Clear all data…” (Settings → General), which signs out and revokes every Google account and deletes all local calendars, tasks, settings, tokens and the license file;
        or answer “Yes” when the uninstaller asks whether to delete your data (answering “No” keeps it in <code>%APPDATA%\DeskCalendar</code>, which you can delete yourself later).
        None of these delete data stored in your Google account. If you are offline when clearing, local data is still deleted but revocation may not complete; in that case remove the app’s access on the Google page above.</p>
 
