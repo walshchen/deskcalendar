@@ -24,7 +24,7 @@
 
 <main class="wrap">
   <section>
-    <p class="muted">生效日期：2026 年 12 月 11 日</p>
+    <p class="muted">生效日期：2026 年 12 月 12 日</p>
     <p>桌面月曆（以下稱「本程式」）是安裝在您電腦上的 Windows 桌面應用程式。本政策說明本程式會存取哪些資料、如何使用，以及您可以如何控制。</p>
     <p><strong>重點：</strong>本程式沒有開發者的伺服器。您的資料只存在您自己的電腦上，並且只在您的電腦與 Google 之間傳輸。開發者無法取得、也不會收集您的任何資料。</p>
   </section>
@@ -85,9 +85,11 @@
     <ul>
       <li><strong>移除單一帳號：</strong>在本程式「設定 → Google 帳號」選取帳號後按「移除帳號」。本程式會刪除這台電腦上該帳號的所有資料與登入憑證，並向 Google 撤銷授權。</li>
       <li><strong>從 Google 端撤銷：</strong>到 <a href="https://myaccount.google.com/permissions" rel="noopener">Google 帳戶的第三方存取權頁面</a>移除本程式的存取權。</li>
-      <li><strong>刪除全部本機資料：</strong>解除安裝後，刪除 <code>%APPDATA%\DeskCalendar</code> 資料夾。</li>
+      <li><strong>清除所有資料：</strong>在本程式「設定 → 一般」按「清除所有資料…」。本程式會登出所有 Google 帳號並向 Google 撤銷授權，刪除這台電腦上的行事曆、待辦事項、設定與登入憑證，然後結束。</li>
+      <li><strong>解除安裝時刪除：</strong>解除安裝程式會詢問是否一併刪除資料。選「是」的效果與「清除所有資料」相同；選「否」則資料會保留在 <code>%APPDATA%\DeskCalendar</code> 資料夾，您也可以之後自行刪除該資料夾。</li>
     </ul>
     <p>以上動作不會刪除您存放在 Google 上的日曆與工作。</p>
+    <p>清除時若沒有網路連線，本機資料仍會刪除，但向 Google 撤銷授權可能無法完成；此時請到上述 Google 帳戶頁面手動移除本程式的存取權。</p>
   </section>
 
   <section>
@@ -105,7 +107,7 @@
 
   <section>
     <h2>Privacy Policy (English)</h2>
-    <p class="muted">Effective date: December 11, 2026</p>
+    <p class="muted">Effective date: December 12, 2026</p>
     <p>DeskCalendar (“the app”) is a Windows desktop application installed on your own computer. The app has no developer-operated server.
        Your data is stored only on your computer and is transmitted only between your computer and Google. The developer cannot access and does not collect any of your data.</p>
 
@@ -133,7 +135,9 @@
     <h3>Retention and deletion</h3>
     <p>Data stays on your computer until you remove it. You can remove an account in the app (Settings → Google accounts → Remove account), which deletes that account’s local data and tokens and revokes access;
        revoke access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>;
-       or delete the <code>%APPDATA%\DeskCalendar</code> folder after uninstalling. None of these delete data stored in your Google account.</p>
+       use “Clear all data…” (Settings → General), which signs out and revokes every Google account and deletes all local calendars, tasks, settings and tokens;
+       or answer “Yes” when the uninstaller asks whether to delete your data (answering “No” keeps it in <code>%APPDATA%\DeskCalendar</code>, which you can delete yourself later).
+       None of these delete data stored in your Google account. If you are offline when clearing, local data is still deleted but revocation may not complete; in that case remove the app’s access on the Google page above.</p>
 
     <h3>Children</h3>
     <p>The app is not directed to children under 13 and does not knowingly collect personal information from children.</p>
