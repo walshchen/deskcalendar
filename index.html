@@ -80,20 +80,38 @@
        開發者沒有架設任何伺服器，也無法看到您的資料。詳情請見<a href="privacy.html">隱私權政策</a>。</p>
   </section>
 
-  <section>
+  <section id="license">
     <h2>Google 授權檔</h2>
-    <p>安裝檔本身不含連接 Google 所需的設定。要同步 Google 日曆，需要先匯入開發者提供的「授權檔」（<code>.lic</code>）：</p>
+    <p>安裝檔本身不含連接 Google 所需的設定。要同步 Google 日曆，需要先匯入開發者提供的「授權檔」（<code>.lic</code>）。
+       授權檔由開發者簽發，無法自行產生或修改。</p>
+
+    <h3>如何申請與匯入</h3>
     <ol>
-      <li>向開發者取得授權檔（聯絡方式見本頁下方）。</li>
-      <li>開啟「設定 → Google 帳號」，按「匯入授權檔…」選取該檔案。</li>
-      <li>按「新增帳號…」登入您的 Google 帳號。</li>
+      <li>先<a href="#download">下載並安裝</a>桌面月曆。沒有授權檔也可以安裝與使用本機功能。</li>
+      <li>在小工具或系統匣圖示上按右鍵，選「設定…」，切到「Google 帳號」分頁，
+          複製畫面上的<strong>本機代碼</strong>（格式為 <code>XXXXX-XXXXX</code>）。</li>
+      <li>寫信給開發者（<a href="#contact">聯絡方式</a>見本頁下方），信中請附上您的稱呼與本機代碼。
+          不需要提供 Google 帳號或密碼。</li>
+      <li>收到開發者回覆的 <code>.lic</code> 檔後，把它存到電腦上。</li>
+      <li>回到「設定 → Google 帳號」，按「匯入授權檔…」選取該檔案。畫面顯示授權對象與到期日就表示匯入成功。</li>
+      <li>按「新增帳號…」，在瀏覽器登入您的 Google 帳號並同意權限，程式會自動開始第一次同步。</li>
     </ol>
+    <ul>
+      <li><strong>續期：</strong>到期前用同樣的方式來信申請，匯入新的授權檔即可，不必重新登入 Google。</li>
+      <li><strong>換電腦或重灌 Windows：</strong>本機代碼會改變。如果您的授權檔有綁定電腦，請附上新的本機代碼重新申請。</li>
+      <li><strong>匯入時顯示「這個授權檔是給另一台電腦用的」：</strong>表示本機代碼不符，請把畫面上的本機代碼告訴開發者。</li>
+      <li><strong>請勿轉寄或公開授權檔：</strong>授權檔是發給您個人使用的。</li>
+    </ul>
+
+    <h3>使用須知</h3>
     <ul>
       <li><strong>有效期限：</strong>授權檔通常為期一年，到期日顯示在「設定 → Google 帳號」。到期前 14 天起，程式會每天提醒一次。</li>
       <li><strong>到期之後：</strong>Google 同步會停止，已經下載到電腦上的行事曆仍然看得到。匯入新的授權檔就會恢復，不必重新登入。</li>
-      <li><strong>綁定電腦：</strong>授權檔可能只限一台電腦使用。申請時請提供「設定 → Google 帳號」顯示的本機代碼。</li>
-      <li><strong>沒有授權檔：</strong>本機日曆、待辦事項、ICS 匯入與訂閱都能照常使用，只是無法同步 Google。
-          您也可以改用自己建立的 Google API 用戶端，這種方式不需要授權檔。</li>
+      <li><strong>綁定電腦：</strong>授權檔可能只限一台電腦使用，所以申請時需要本機代碼。</li>
+      <li><strong>沒有授權檔：</strong>本機日曆、待辦事項、ICS 匯入與訂閱都能照常使用，只是無法同步 Google。</li>
+      <li><strong>不想申請授權檔：</strong>您也可以到 Google Cloud Console 建立自己的 Google API 用戶端，
+          在「設定 → Google 帳號」按「匯入 JSON…」匯入，這種方式不需要授權檔，也沒有期限。
+          步驟請按同一頁的「如何取得？」，或看安裝資料夾裡的「Google帳號設定說明」。</li>
     </ul>
     <p>授權檔只存放在您的電腦上，內容是連接 Google 所需的設定、授權對象名稱與到期日，不包含您的行事曆或帳號資料。</p>
   </section>
@@ -111,9 +129,9 @@
        <a href="https://myaccount.google.com/permissions" rel="noopener">Google 帳戶的第三方存取權頁面</a>手動移除。</p>
   </section>
 
-  <section>
+  <section id="contact">
     <h2>聯絡方式</h2>
-    <p>使用上的問題或隱私相關的詢問，請來信：<a href="mailto:walshchen@gmail.com">walshchen@gmail.com</a></p>
+    <p>申請授權檔、使用上的問題或隱私相關的詢問，請來信：<a href="mailto:walshchen@gmail.com">walshchen@gmail.com</a></p>
   </section>
 </main>
 
