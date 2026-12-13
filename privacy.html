@@ -24,9 +24,10 @@
 
 <main class="wrap">
   <section>
-    <p class="muted">生效日期：2026 年 12 月 12 日</p>
+    <p class="muted">生效日期：2026 年 12 月 13 日</p>
     <p>桌面月曆（以下稱「本程式」）是安裝在您電腦上的 Windows 桌面應用程式。本政策說明本程式會存取哪些資料、如何使用，以及您可以如何控制。</p>
-    <p><strong>重點：</strong>本程式沒有開發者的伺服器。您的資料只存在您自己的電腦上，並且只在您的電腦與 Google 之間傳輸。開發者無法取得、也不會收集您的任何資料。</p>
+    <p><strong>重點：</strong>本程式沒有開發者的伺服器。您的資料只存在您自己的電腦上，並且只在您的電腦與 Google 之間傳輸。本程式不會把您的任何資料傳給開發者，開發者也無法取得您的行事曆、工作或 Google 帳號資料。</p>
+    <p>唯一會讓開發者收到您資訊的情況，是您主動寫信向開發者申請 Google 授權檔；這時開發者只會收到您在信中提供的內容，詳見<a href="#license-request">第 6 節</a>。</p>
   </section>
 
   <section>
@@ -60,7 +61,7 @@
       <li>Google 發給本程式的登入憑證（權杖）以 Windows 內建的資料保護機制（DPAPI）加密，只有同一個 Windows 使用者帳戶能解開。</li>
       <li>本程式不會把資料上傳到開發者或任何第三方的伺服器。</li>
       <li><strong>Google 授權檔：</strong>如果您匯入了開發者提供的授權檔，它會存放在同一個資料夾。檔案內容是連接 Google 所需的用戶端設定、授權對象名稱、到期日，以及（若有綁定）由這台電腦的 Windows 識別碼換算出的本機代碼；不包含您的行事曆、工作或 Google 帳號資料。
-          授權檔的檢查完全在您的電腦上進行，程式不會為此連線到開發者或任何伺服器。本機代碼只顯示在設定畫面，只有在您自己把它告訴開發者時，開發者才會知道。</li>
+          授權檔的檢查完全在您的電腦上進行，程式不會為此連線到開發者或任何伺服器。本機代碼只顯示在設定畫面，只有在您自己把它告訴開發者時，開發者才會知道（見<a href="#license-request">第 6 節</a>）。</li>
     </ul>
   </section>
 
@@ -94,13 +95,31 @@
     <p>清除時若沒有網路連線，本機資料仍會刪除，但向 Google 撤銷授權可能無法完成；此時請到上述 Google 帳戶頁面手動移除本程式的存取權。</p>
   </section>
 
+  <section id="license-request">
+    <h2>6. 申請授權檔時您提供的資料</h2>
+    <p>Google 授權檔是以電子郵件向開發者申請的。這個過程在本程式之外進行，本程式不會自動傳送任何資料給開發者。當您主動來信申請時，開發者會收到：</p>
+    <ul>
+      <li>您的電子郵件地址與信件內容；</li>
+      <li>您在信中提供的稱呼；</li>
+      <li>您在信中提供的本機代碼。本機代碼是由這台電腦的 Windows 識別碼經單向運算得出的短碼，無法從它還原出原始識別碼，也不包含您的姓名、帳號或行事曆內容。</li>
+    </ul>
+    <p>申請時不需要、也請不要提供您的 Google 帳號密碼。開發者不會因為您申請授權檔而取得您的行事曆、工作或 Google 帳號資料。</p>
+    <ul>
+      <li><strong>用途：</strong>上述資訊只用來簽發與續發授權檔，以及回覆您的來信。您的稱呼、本機代碼與到期日會寫進發給您的授權檔。</li>
+      <li><strong>保存：</strong>申請信件保存在開發者的電子郵件信箱（由 Gmail 提供服務）。開發者的電腦上會保留已簽發授權檔的副本，用於續發與管理。</li>
+      <li><strong>分享：</strong>開發者不會出售這些資訊，也不會提供給第三方。</li>
+      <li><strong>刪除：</strong>您可以隨時來信要求刪除您的申請信件與授權檔副本。已經匯入您電腦的授權檔不受影響，您可以用第 5 節的「清除所有資料」自行移除。</li>
+    </ul>
+    <p>如果您改用自己建立的 Google API 用戶端，就不需要申請授權檔，開發者也不會收到上述任何資訊。</p>
+  </section>
+
   <section>
-    <h2>6. 兒童</h2>
+    <h2>7. 兒童</h2>
     <p>本程式並非以未滿 13 歲的兒童為對象，也不會刻意收集兒童的個人資料。</p>
   </section>
 
   <section>
-    <h2>7. 政策變更與聯絡方式</h2>
+    <h2>8. 政策變更與聯絡方式</h2>
     <p>本政策若有修改，會更新本頁面與上方的生效日期。</p>
     <p>對本政策有任何疑問，請來信：<a href="mailto:walshchen@gmail.com">walshchen@gmail.com</a></p>
   </section>
@@ -109,9 +128,10 @@
 
   <section>
     <h2>Privacy Policy (English)</h2>
-    <p class="muted">Effective date: December 12, 2026</p>
+    <p class="muted">Effective date: December 13, 2026</p>
     <p>DeskCalendar (“the app”) is a Windows desktop application installed on your own computer. The app has no developer-operated server.
-       Your data is stored only on your computer and is transmitted only between your computer and Google. The developer cannot access and does not collect any of your data.</p>
+       Your data is stored only on your computer and is transmitted only between your computer and Google. The app sends none of your data to the developer, and the developer cannot access your calendar, task or Google account data.
+       The only case in which the developer receives information from you is when you choose to email the developer to request a Google license file; see “Requesting a license file” below.</p>
 
     <h3>Data the app accesses</h3>
     <p>Only after you sign in to a Google account inside the app, the app uses Google APIs to access:</p>
@@ -142,6 +162,16 @@
        use “Clear all data…” (Settings → General), which signs out and revokes every Google account and deletes all local calendars, tasks, settings, tokens and the license file;
        or answer “Yes” when the uninstaller asks whether to delete your data (answering “No” keeps it in <code>%APPDATA%\DeskCalendar</code>, which you can delete yourself later).
        None of these delete data stored in your Google account. If you are offline when clearing, local data is still deleted but revocation may not complete; in that case remove the app’s access on the Google page above.</p>
+
+    <h3>Requesting a license file</h3>
+    <p>A Google license file is requested from the developer by email. This happens outside the app; the app never sends anything to the developer automatically.
+       When you choose to send a request, the developer receives your email address and message, the name you give, and the machine code you give.
+       The machine code is a short code derived one-way from this computer’s Windows identifier; the original identifier cannot be recovered from it, and it contains no name, account or calendar data.
+       You do not need to, and should not, send your Google password. Requesting a license gives the developer no access to your calendar, task or Google account data.</p>
+    <p>This information is used only to issue and renew license files and to reply to you; the name, machine code and expiry date are written into the license file sent to you.
+       Request emails are kept in the developer’s mailbox (provided by Gmail), and copies of issued license files are kept on the developer’s computer for renewal and administration.
+       The information is not sold or given to third parties. You can ask by email at any time to have your request emails and license copies deleted; a license file already imported on your computer is unaffected and can be removed with “Clear all data…”.
+       If you use your own Google API client instead, no license file is needed and the developer receives none of this information.</p>
 
     <h3>Children</h3>
     <p>The app is not directed to children under 13 and does not knowingly collect personal information from children.</p>
